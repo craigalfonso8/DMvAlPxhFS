@@ -1,0 +1,19 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple']
+favorite_color = random.choice(colors)
+
+if favorite_color == 'red':
+    print("Your favorite color is red.")
+elif favorite_color == 'blue':
+    print("Your favorite color is blue.")
+elif favorite_color == 'green':
+    print("Your favorite color is green.")
+elif favorite_color == 'yellow':
+    print("Your favorite color is yellow.")
+elif favorite_color == 'orange':
+    print("Your favorite color is orange.")
+else:
+    print("Your favorite color is purple.")
+```
